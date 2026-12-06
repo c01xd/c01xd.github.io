@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Cold</title>
 <style>
@@ -59,6 +61,14 @@ body.entered .links a:nth-child(7){transition-delay:.77s}
  .bg,h1,.av,.links a{transform:none!important}
  body.entered .bg,body.entered h1,body.entered .av,body.entered .links a{transition:opacity .6s ease!important;transition-delay:0s!important}
 }
+
+.poem{width:100%;max-width:340px;margin-top:38px;padding-top:30px;position:relative;direction:rtl;text-align:center;font-family:var(--pf,"Amiri"),"Scheherazade New","Noto Naskh Arabic","Traditional Arabic",serif;color:rgba(235,232,226,.82);text-shadow:0 1px 10px #000}
+.poem::before{content:"";position:absolute;top:0;left:50%;width:44px;height:1px;margin-left:-22px;background:rgba(255,255,255,.28)}
+.poem .bayt{margin-bottom:22px;font-size:21px;line-height:2.15}
+.poem .bayt span{display:block}
+.poem{opacity:0;transform:translateY(14px)}
+body.entered .poem{opacity:1;transform:none;transition:opacity .8s cubic-bezier(.22,.8,.3,1) 1s,transform .8s cubic-bezier(.22,.8,.3,1) 1s}
+@media (prefers-reduced-motion:reduce){.poem{transform:none!important}body.entered .poem{transition:opacity .6s ease!important}}
 </style>
 </head>
 <body>
@@ -78,6 +88,10 @@ body.entered .links a:nth-child(7){transition-delay:.77s}
     <a href="https://www.sharespotapp.com/c01xd" target="_blank" rel="noopener noreferrer">ShareSpot</a>
     <a href="https://c01xd1.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
   </nav>
+  <section class="poem" lang="ar">
+    <div class="bayt"><span>أَمُرُّ عَلى الدِيارِ دِيارِ لَيلى</span><span>أُقَبِّلُ ذا الجِدارَ وَذا الجِدارا</span></div>
+    <div class="bayt"><span>وَما حُبُّ الدِّيارِ شَغَفنَ قَلبي</span><span>وَلَكِن حُبُّ مَن سَكَنَ الدِّيارا</span></div>
+  </section>
 </main>
 <script>
 const a=document.getElementById('song'),e=document.getElementById('enter');
